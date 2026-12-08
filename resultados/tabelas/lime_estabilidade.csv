@@ -1,0 +1,8 @@
+exemplo,rotulo,palavras_estaveis,jaccard
+0,1,"and, die, expensive, havent, helpless, i, scared, so",0.67
+1,0,"can, clingy, feelings, i, my, nonetheless, not, t",0.67
+2,1,"always, cloud, confused, files, hated, i, life, m, nail",0.82
+3,1,"bf, i, lose, me, memory, myself, terrible, this",0.67
+4,1,"angry, anxiety, hard, i, me, storming, t",0.54
+5,0,"asked, have, help, helped, if, me, no, that, you",0.82
+6,0,"desk, i, is, my, questions, representative",0.43

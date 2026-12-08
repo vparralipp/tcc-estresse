@@ -1,0 +1,9 @@
+fracao,exemplos,n,dif_f1_pp,ic95_inf_pp,ic95_sup_pp
+0.1,todos,715,4.83,3.18,6.53
+0.1,sem subreddits em comum,568,4.44,2.46,6.47
+0.25,todos,715,3.65,2.35,5.0
+0.25,sem subreddits em comum,568,3.7,2.15,5.29
+0.5,todos,715,1.54,0.39,2.73
+0.5,sem subreddits em comum,568,1.47,0.06,2.9
+1.0,todos,715,1.63,0.42,2.86
+1.0,sem subreddits em comum,568,2.3,0.87,3.74
