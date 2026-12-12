@@ -31,6 +31,25 @@ figuras/                               figuras geradas pelo notebook
 
 As tabelas e figuras do artigo são geradas por código a partir de `resultados.csv`, sem digitação manual de valores.
 
+## Ambiente
+
+Google Colab com GPU NVIDIA T4. Versões conferidas no ambiente do Colab em dezembro de 2026:
+
+| Biblioteca | Versão |
+|---|---|
+| Python | 3.13.18 |
+| CUDA | 13.0 |
+| PyTorch | 2.14.1 |
+| Transformers | 5.24.1 |
+| Datasets | 5.0.1 |
+| scikit-learn | 1.6.1 |
+| Accelerate | 1.16.0 |
+| bitsandbytes | 0.51.0 |
+| LIME | 0.2.0.1 |
+| statsmodels | 0.15.0 |
+| NumPy | 2.4.6 |
+| pandas | 2.2.3 |
+
 ## Como reproduzir
 
 1. Abra o notebook no Google Colab e escolha **GPU T4** em *Ambiente de execução*.
