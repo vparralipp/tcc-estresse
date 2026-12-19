@@ -31,6 +31,16 @@ figuras/                               figuras geradas pelo notebook
 
 As tabelas e figuras do artigo são geradas por código a partir de `resultados.csv`, sem digitação manual de valores.
 
+Figuras do artigo:
+
+| Artigo | Arquivo | Conteúdo |
+|---|---|---|
+| Fig. 1 | `figuras/eda.png` | tamanho dos textos e proporção de estresse por domínio |
+| Fig. 2 | `figuras/curva_eficiencia_artigo.png` | F1 (%) por fração do treino |
+| Fig. 3 | `figuras/transferencia_dominios.png` | queda de F1 fora do domínio |
+
+As demais figuras de `figuras/` são complementares e não aparecem no artigo.
+
 ## Ambiente
 
 Google Colab com GPU NVIDIA T4. Versões conferidas no ambiente do Colab em dezembro de 2026:
